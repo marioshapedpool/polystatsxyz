@@ -8,14 +8,6 @@ require (
 )
 
 require (
-	github.com/golang/protobuf v1.4.3 // indirect
-	github.com/mattn/go-sqlite3 v2.0.3+incompatible // indirect
-	google.golang.org/protobuf v1.25.0 // indirect
-)
-
-require (
-	github.com/Cludch/csgo-demodownloader v1.1.0
-	github.com/Philipp15b/go-steam v1.0.1-0.20210114153801-d651727c648f
 	github.com/dustin/go-humanize v1.0.1 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect

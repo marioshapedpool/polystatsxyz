@@ -1,0 +1,14 @@
+{
+  "name": "gc-service",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "fs": "^0.0.1-security",
+    "globaloffensive": "^2.3.0",
+    "node-cs2": "^2.2.2",
+    "steam-user": "^5.3.0"
+  }
+}
